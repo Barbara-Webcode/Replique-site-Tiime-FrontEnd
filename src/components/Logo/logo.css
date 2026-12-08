@@ -1,0 +1,15 @@
+.logo {
+  margin-bottom: 1px;
+  background-color: rgb(244, 162, 162);
+  width: var(--w-sidebar);
+  height: var(--h-header);
+  padding: 10px 0;
+
+  img {
+    height: calc(var(--h-header) - 20px);
+    width: 140px;
+    object-fit: cover;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+}

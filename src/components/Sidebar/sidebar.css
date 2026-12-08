@@ -1,0 +1,5 @@
+.sidebar {
+  width: var(--w-sidebar);
+  background-color: rgb(181, 76, 170);
+  height: 100%;
+}

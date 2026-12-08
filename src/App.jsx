@@ -11,7 +11,6 @@ import AppLayout from "./layouts/AppLayout";
 
 import Login from "./pages/Login/Login";
 import SignUp from "./pages/SignUp/SignUp";
-
 import Main from "./pages/Main/Main";
 
 import Transaction from "./pages/Account/Transaction/Transaction";

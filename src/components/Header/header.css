@@ -1,0 +1,9 @@
+.header-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background-color: beige;
+  height: var(--h-header);
+  gap: 30px;
+  padding: 20px;
+}

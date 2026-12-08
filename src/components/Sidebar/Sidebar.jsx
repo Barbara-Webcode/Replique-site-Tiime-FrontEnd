@@ -2,7 +2,7 @@ import "./sidebar.css";
 
 const Sidebar = () => {
   return (
-    <main>
+    <main className="sidebar">
       <h1>Barre Latérale</h1>
     </main>
   );

@@ -1,9 +1,21 @@
-/* .app-layout {
+.app-layout {
   height: 100vh;
+  display: flex;
 
-  .app-content {
-    width: 100px;
-    background-color: rgb(89, 89, 151);
-    height: 100%;
+  .app-left {
+    display: flex;
+    flex-direction: column;
+    width: var(--w-sidebar);
   }
-} */
+
+  .app-right {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* prend toute la largeur restante */
+    min-width: 0;
+
+    .app-main {
+      flex: 1; /* prend la hauteur restante */
+    }
+  }
+}
