@@ -2,4 +2,11 @@
   width: var(--w-sidebar);
   background-color: rgb(181, 76, 170);
   height: 100%;
+
+  .menu h2 {
+  }
+  .menu ul li {
+    padding-left: 15px;
+    margin: 5px;
+  }
 }
