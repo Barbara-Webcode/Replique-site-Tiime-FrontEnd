@@ -1,4 +1,5 @@
 const menuItems = [
+  // Les routes sont identiques à App.jsx
   {
     label: "Comptes",
     children: [{ label: "Transaction", to: "/account/transaction" }],
@@ -21,7 +22,7 @@ const menuItems = [
   {
     label: "Dépenses",
     children: [
-      { label: "Factures recues", to: "/expenses/receivedInvoicing" },
+      { label: "Factures recues", to: "/expenses/receivedInvoices" },
       { label: "Notes de frais", to: "/expenses/expensesReports" },
       { label: "Trajets", to: "/expenses/trips" },
     ],

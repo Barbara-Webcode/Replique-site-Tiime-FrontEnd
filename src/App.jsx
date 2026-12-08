@@ -63,9 +63,9 @@ const App = () => {
             <Route path="/expenses">
               <Route
                 index
-                element={<Navigate to="recevedInvoicing" replace />}
+                element={<Navigate to="receivedInvoices" replace />}
               />
-              <Route path="recevedInvoicing" element={<ReceivedInvoicing />} />
+              <Route path="receivedInvoices" element={<ReceivedInvoicing />} />
               <Route path="expensesReports" element={<ExpensesReports />} />
               <Route path="trips" element={<Trips />} />
             </Route>
