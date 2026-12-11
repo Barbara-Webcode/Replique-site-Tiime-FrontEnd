@@ -1,0 +1,208 @@
+/* =========================================================
+   Page d'inscription
+   ========================================================= */
+
+.signup {
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 16px 100px;
+  font-weight: 500;
+  background: linear-gradient(135deg, #f1f4fd 0%, #f8f8f8 100%);
+}
+
+/* ----- En-tête : logo + titre ----- */
+.signup-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.signup-header img {
+  width: 32px;
+}
+
+.signup-header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* ----- Titre : icône + texte ----- */
+.signup-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.signup-title img {
+  width: 52px;
+}
+
+.signup-title h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* ----- Le formulaire : une colonne centrée ----- */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 690px;
+}
+
+/* ----- La carte blanche ----- */
+.signup-card {
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(61, 82, 115, 0.08);
+}
+
+.signup-card h3 {
+  margin: 0 0 24px;
+  padding-bottom: 16px;
+  font-size: 18px;
+  border-bottom: 1px solid #e6e9f0; /* le trait sous le titre */
+}
+
+/* ----- Les champs : deux colonnes ----- */
+.signup-fields {
+  display: flex;
+  flex-wrap: wrap; /* à la ligne quand la place manque */
+  gap: 24px;
+}
+
+.field {
+  /* flex: pas de grandissement, pas de rétrécissement, largeur = une moitié moins l'espace */
+  flex: 0 0 calc(50% - 12px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 12px;
+}
+
+.field input {
+  height: 46px;
+  padding: 0 12px;
+  font-size: 16px;
+  font-family: inherit;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.field input::placeholder {
+  color: #9aa5ba;
+  font-style: italic;
+}
+
+/* Le champ sélectionné : un halo violet */
+.field input:focus {
+  outline: none;
+  border-color: var(--violet);
+  box-shadow: 0 0 0 3px rgba(123, 131, 245, 0.2);
+}
+
+/* ----- Le rappel des règles du mot de passe ----- */
+.signup-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 28px 0 20px;
+  font-size: 12px;
+}
+
+.signup-info svg {
+  flex-shrink: 0; /* l'icône ne se rétrécit jamais */
+  font-size: 22px;
+}
+
+/* ----- La case de consentement ----- */
+.signup-consent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.signup-consent input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #3d5273; /* la couleur de la case cochée */
+}
+
+.signup-consent a,
+.signup-login a {
+  color: var(--violet);
+}
+
+/* ----- Le message d'erreur ----- */
+.signup-error {
+  margin: 0;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #b3261e;
+  background: #fdecea;
+  border-radius: 6px;
+}
+
+/* ----- "J'ai déjà un compte" ----- */
+.signup-login {
+  margin: 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ----- La barre fixe en bas, avec le bouton ----- */
+.signup-footer {
+  position: fixed; /* collée au bas de l'écran, même quand on défile */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #eceff5;
+}
+
+.signup-footer button {
+  min-width: 190px;
+  height: 40px;
+  padding: 0 24px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  color: white;
+  background: var(--green);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* Le bouton désactivé : vert pâle */
+.signup-footer button:disabled {
+  background: var(--green-light);
+  cursor: not-allowed;
+}
+
+/* ----- Sur téléphone : une seule colonne ----- */
+@media (max-width: 640px) {
+  .field {
+    flex-basis: 100%;
+  }
+
+  .signup-title h2 {
+    font-size: 18px;
+  }
+}
